@@ -160,3 +160,4 @@ Here are ideas that fit naturally with what you've already built, roughly ordere
 ## License
 
 No license has been specified. All rights reserved by the author unless stated otherwise.
+⚠️ All assets are self-made by me and nobody else(sorry for my poor artists). No claims will be tolerated.
